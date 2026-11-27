@@ -60,6 +60,7 @@ I split the print into 3 pieces:
 - Main PLA body (Color customizable)
 - Bottom TPU flaps for adjustable fitting
 Now I could easily support every color choice I put and also have less waste if one of the prints go wrong, as each print is now smaller.
+
 ![Poster](/Sofa%20Pad/Images/Red.jpeg)
 # Results
 I had a polished product rather than an in progress build that my dad used every day for even things other than using his mouse. Seeing my custom design solve a problem and get used as a daily tool and become a unique conversation starter makes me want to try harder to solve other problems.
