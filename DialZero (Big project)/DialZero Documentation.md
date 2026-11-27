@@ -58,7 +58,7 @@ After designing it, I knew that I wanted to sell this as a product on Etsy, so I
 # Results
 I had a working product that could control all my media, and using it was as seamless as clicking space bar on your keyboard between every word. 
 
-I also had a strong Etsy listing that I have just recently made and already had a few custom orders for DialZero. On my Etsy shop, looking at the stats, I see that this product gets the most views too averaging around 30 per week.
+I also had a strong Etsy listing that I have just recently made and already had a few custom orders for DialZero. On my Etsy shop, looking at the stats, I see that this product gets the second most views too averaging around 30 per week. First viewed being [Sofapad](https://github.com/Saarsy/Portfolio/blob/main/Sofa%20Pad/Sofa%20Pad%20Documentation.md)
 Link to listing: https://makrix.etsy.com/listing/4556098632
 
 ![Poster](/DialZero%20(Big%20project)/Images/SS3.jpeg)

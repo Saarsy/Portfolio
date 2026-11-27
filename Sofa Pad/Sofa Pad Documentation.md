@@ -4,6 +4,8 @@
 - [Prototype 1](#prototype-1)
 - [Prototype 2](#prototype-2)
 - [Prototype 3](#prototype-3)
+- [Prototype 4](#prototype-4)
+- [Prototype 5](#prototype-5)
 - [Results](#results)
 - [What's Next](#whats-next)
 # The Problem / Why I Built It
@@ -49,13 +51,21 @@ This prototype consisted of the changes that led it to being sellable: the new b
 ![Poster](/Sofa%20Pad/Images/Big.jpeg)
 ![Poster](/Sofa%20Pad/Images/Small.jpeg)
 ![Poster](/Sofa%20Pad/Images/Bottom.jpeg)
-![Poster](/Sofa%20Pad/Images/Drawing.jpeg)
-
+# Prototype 4
+After making the last prototype and selling a few, I realized that the Sofapad's PLA base material would not withstand high temperatures after an extended period of time. I knew I had to at least switch the material of the top surface. To solve this, I researched and found another material called PETG, which had much better heat resistance and durability. It was also the same price as PLA, so my costs wouldn't change. I printed the other models then on in full black PETG.
+# Prototype 5
+Very soon I would hit another problem, when customers ordered colors other then black, I could not print them as the PETG black doesn't bond with my existing PLA colors. One route was to order a PETG version of every color I supported but that would be expensive and wasteful. Instead I modeled my solution. 
+I split the print into 3 pieces:
+- Black PETG top plate
+- Main PLA body (Color customizable)
+- Bottom TPU flaps for adjustable fitting
+Now I could easily support every color choice I put and also have less waste if one of the prints go wrong, as each print is now smaller.
+![Poster](/Sofa%20Pad/Images/Red.jpeg)
 # Results
 I had a polished product rather than an in progress build that my dad used every day for even things other than using his mouse. Seeing my custom design solve a problem and get used as a daily tool and become a unique conversation starter makes me want to try harder to solve other problems.
 ## Marketing/Etsy
 When going to family friends’ houses, I saw that they might have the same problem as my dad did. I knew many people were looking for something like this, but looking on the market, you see nothing like the product I designed. I knew this had potential. That’s why this is one of the top-selling things on my Etsy shop so far. I know this has even greater potential, so I will need to keep on iterating this design.
+Link to listing: https://makrix.etsy.com/listing/4556098632
 # What's Next
-- Use PETG for withstanding higher temperatures
 - Grow Etsy sales for this product
 - Use the space inside the model for small storage (Ex: Pen holder inside)
