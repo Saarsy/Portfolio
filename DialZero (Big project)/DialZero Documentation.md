@@ -61,7 +61,7 @@ I had a working product that could control all my media, and using it was as sea
 I also had a strong Etsy listing that I have just recently made and already had a few custom orders for DialZero. On my Etsy shop, looking at the stats, I see that this product gets the second most views too averaging around 30 per week. First viewed being [Sofapad](https://github.com/Saarsy/Portfolio/blob/main/Sofa%20Pad/Sofa%20Pad%20Documentation.md)
 Link to listing: https://makrix.etsy.com/listing/4556098632
 
-![Poster](/DialZero%20(Big%20project)/Images/SS3.jpeg)
+![Poster](/DialZero%20(Big%20project)/Images/SS3.png)
 
 # What's Next
 - Vial/QMK for easier config

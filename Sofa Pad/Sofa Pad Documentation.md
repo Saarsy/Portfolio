@@ -68,6 +68,8 @@ I had a polished product rather than an in progress build that my dad used every
 ## Marketing/Etsy
 When going to family friends’ houses, I saw that they might have the same problem as my dad did. I knew many people were looking for something like this, but looking on the market, you see nothing like the product I designed. I knew this had potential. That’s why this is one of the top-selling things on my Etsy shop so far. I know this has even greater potential, so I will need to keep on iterating this design.
 Link to listing: https://makrix.etsy.com/listing/4556098632
+
+![Poster](/Sofa%20Pad/Images/SS1.png)
 # What's Next
 - Grow Etsy sales for this product
 - Use the space inside the model for small storage (Ex: Pen holder inside)
